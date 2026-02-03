@@ -1,0 +1,28 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="50" y="50" width="1100" height="530" fill="#111111" stroke="#FCA311" stroke-width="2"/>
+  
+  <!-- AI Icon -->
+  <g transform="translate(200, 250)">
+    <rect x="0" y="0" width="140" height="140" fill="#1a1a1a" rx="20" stroke="#FCA311" stroke-width="3"/>
+    <circle cx="45" cy="55" r="12" fill="#FCA311"/>
+    <circle cx="95" cy="55" r="12" fill="#FCA311"/>
+    <path d="M35 90 Q70 110 105 90" stroke="#FCA311" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="70" y="175" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FCA311" text-anchor="middle">AI</text>
+  </g>
+  
+  <!-- VS -->
+  <text x="600" y="340" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#FCA311" text-anchor="middle">VS</text>
+  
+  <!-- Human Icon -->
+  <g transform="translate(760, 250)">
+    <rect x="0" y="0" width="140" height="140" fill="#1a1a1a" rx="20" stroke="#FCA311" stroke-width="3"/>
+    <circle cx="70" cy="50" r="25" fill="#FCA311"/>
+    <path d="M40 85 L40 120 M100 85 L100 120 M40 105 L100 105" stroke="#FCA311" stroke-width="4" stroke-linecap="round"/>
+    <text x="70" y="175" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#FCA311" text-anchor="middle">Human</text>
+  </g>
+  
+  <!-- Title -->
+  <text x="600" y="120" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#FCA311" text-anchor="middle">AI vs Human Receptionists</text>
+  <text x="600" y="460" font-family="Arial, sans-serif" font-size="28" fill="#888" text-anchor="middle">Honest Comparison • 2026 Data</text>
+</svg>

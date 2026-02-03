@@ -1,0 +1,34 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="50" y="50" width="1100" height="530" fill="#111111" stroke="#FCA311" stroke-width="2"/>
+  
+  <!-- Phone icon with missed call indicator -->
+  <circle cx="300" cy="315" r="120" fill="#1a1a1a" stroke="#FCA311" stroke-width="3"/>
+  <path d="M270 285 L270 345 L330 345 L330 285" stroke="#FCA311" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="360" r="8" fill="#FCA311"/>
+  
+  <!-- Missed calls indicators -->
+  <g transform="translate(450, 200)">
+    <rect x="0" y="0" width="600" height="80" fill="#1a1a1a" rx="10"/>
+    <text x="20" y="50" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#FCA311">Missed Calls Cost: $150K/Year</text>
+  </g>
+  
+  <!-- Stats visualization -->
+  <g transform="translate(450, 320)">
+    <rect x="0" y="0" width="180" height="120" fill="#1a1a1a" rx="10" stroke="#FCA311" stroke-width="2"/>
+    <text x="90" y="50" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#FCA311" text-anchor="middle">35%</text>
+    <text x="90" y="90" font-family="Arial, sans-serif" font-size="16" fill="#888" text-anchor="middle">Calls Missed</text>
+  </g>
+  
+  <g transform="translate(650, 320)">
+    <rect x="0" y="0" width="180" height="120" fill="#1a1a1a" rx="10" stroke="#FCA311" stroke-width="2"/>
+    <text x="90" y="50" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#FCA311" text-anchor="middle">300</text>
+    <text x="90" y="90" font-family="Arial, sans-serif" font-size="16" fill="#888" text-anchor="middle">Monthly</text>
+  </g>
+  
+  <g transform="translate(850, 320)">
+    <rect x="0" y="0" width="180" height="120" fill="#1a1a1a" rx="10" stroke="#FCA311" stroke-width="2"/>
+    <text x="90" y="50" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#FCA311" text-anchor="middle">$850</text>
+    <text x="90" y="90" font-family="Arial, sans-serif" font-size="16" fill="#888" text-anchor="middle">Per Call</text>
+  </g>
+</svg>

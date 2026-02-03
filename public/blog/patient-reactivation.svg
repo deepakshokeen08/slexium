@@ -1,0 +1,26 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="50" y="50" width="1100" height="530" fill="#111111" stroke="#FCA311" stroke-width="2"/>
+  
+  <!-- Circular arrow (reactivation) -->
+  <g transform="translate(250, 250)">
+    <path d="M70 0 A70 70 0 1 1 0 70" stroke="#FCA311" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M70 0 L50 20 L70 30" fill="#FCA311"/>
+    <circle cx="70" cy="70" r="50" fill="#1a1a1a" stroke="#FCA311" stroke-width="3"/>
+    <text x="70" y="85" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#FCA311" text-anchor="middle">↻</text>
+  </g>
+  
+  <!-- Stats -->
+  <g transform="translate(500, 180)">
+    <text x="0" y="40" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#FCA311">Patient Reactivation</text>
+    <text x="0" y="100" font-family="Arial, sans-serif" font-size="32" fill="#888">Recover $180K+ Annually</text>
+    
+    <rect x="0" y="140" width="280" height="100" fill="#1a1a1a" rx="10" stroke="#FCA311" stroke-width="2"/>
+    <text x="140" y="180" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#FCA311" text-anchor="middle">48%</text>
+    <text x="140" y="220" font-family="Arial, sans-serif" font-size="18" fill="#888" text-anchor="middle">Conversion Rate</text>
+    
+    <rect x="300" y="140" width="280" height="100" fill="#1a1a1a" rx="10" stroke="#FCA311" stroke-width="2"/>
+    <text x="440" y="180" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#FCA311" text-anchor="middle">$15K</text>
+    <text x="440" y="220" font-family="Arial, sans-serif" font-size="18" fill="#888" text-anchor="middle">Monthly Revenue</text>
+  </g>
+</svg>
